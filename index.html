@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landing Glass</title>
+  </head>
+
+  <body class="z-0 min-h-screen bg-[#0b0b14] text-white font-sans overflow-x-hidden">
+    <!-- elemen bacground -->
+    <div class="pointer-events-none fixed inset-0 noise"></div>
+
+    <!-- ========= BLUR ELEMENTS (ASLI, TIDAK DIUBAH) ========= -->
+    <div class="absolute w-full h-[520px] overflow-visible" id="scene">
+      <img
+        src="public/assets/blur1.png"
+        class="pointer-events-none absolute left-0 top-0 translate-x-[0px] translate-y-[0px] z-0"
+      />
+    </div>
+
+    <div class="pointer-events-none fixed inset-0 noise"></div>
+    <div class="absolute w-full h-[520px] overflow-visible" id="scene">
+      <img
+        src="public/assets/blur2.png"
+        class="pointer-events-none absolute left-0 top-0 translate-x-[0px] translate-y-[0px]"
+      />
+    </div>
+
+    <div class="pointer-events-none fixed inset-0 noise"></div>
+    <div class="absolute w-full h-[520px] overflow-visible" id="scene">
+      <img
+        src="public/assets/blur3.png"
+        class="pointer-events-none absolute left-0 top-0 translate-x-[800px] translate-y-[0px] z-20 overflow-hidden"
+      />
+    </div>
+    <!-- ===================================================== -->
+
+    <main class="relative pb-16 pt-6 md:pt-8">
+      <!-- NAVBAR: tetap center & ukuran tidak diubah -->
+      <div class="mx-auto max-w-6xl px-4 md:px-6">
+        <header
+          class="glass-nav relative z-20 flex items-center justify-between gap-4 rounded-2xl border border-white/10 bg-white/5 px-4 py-3 shadow-glass backdrop-blur-xl md:px-6"
+        >
+          <div class="flex items-center gap-3">
+            <!-- logo (ganti sendiri) -->
+            <div class="h-10 w-10 overflow-hidden rounded-full border border-white/10 bg-white/10 grid place-items-center">
+              <span class="text-xs opacity-80">logo</span>
+            </div>
+            <div class="tracking-[0.35em] text-lg font-semibold opacity-90">LOREM</div>
+          </div>
+
+          <nav class="hidden items-center gap-8 text-xs font-semibold tracking-[0.25em] opacity-80 md:flex">
+            <a class="hover:opacity-100 transition" href="#!">IPSUM</a>
+            <a class="hover:opacity-100 transition" href="#!">IPSUM</a>
+            <a class="hover:opacity-100 transition" href="#!">IPSUM</a>
+          </nav>
+
+          <div class="flex items-center gap-3">
+            <button
+              id="navCta"
+              class="glass-btn group relative overflow-hidden rounded-full border border-white/10 bg-white/10 px-4 py-2 text-xs font-semibold tracking-[0.2em] shadow-glass backdrop-blur-xl transition hover:bg-white/15"
+            >
+              <span class="relative z-10">IPSUM</span>
+              <span class="shine absolute -inset-10 rotate-12 bg-gradient-to-r from-transparent via-white/20 to-transparent opacity-0 group-hover:opacity-100"></span>
+            </button>
+
+            <button id="mobileBtn" class="md:hidden rounded-xl border border-white/10 bg-white/5 px-3 py-2">
+              <span class="text-xs opacity-80">MENU</span>
+            </button>
+          </div>
+
+          <!-- mobile menu -->
+          <div
+            id="mobileMenu"
+            class="hidden absolute left-0 right-0 top-[calc(100%+10px)] mx-auto w-[calc(100%-4px)] rounded-2xl border border-white/10 bg-white/5 p-4 shadow-glass backdrop-blur-xl md:hidden"
+          >
+            <div class="flex flex-col gap-3 text-xs font-semibold tracking-[0.25em] opacity-90">
+              <a class="hover:opacity-100 transition" href="#!">IPSUM</a>
+              <a class="hover:opacity-100 transition" href="#!">IPSUM</a>
+              <a class="hover:opacity-100 transition" href="#!">IPSUM</a>
+            </div>
+          </div>
+        </header>
+      </div>
+
+      <!-- HERO -->
+      <section class="relative z-10 mt-14">
+        <div class="mx-auto w-full px-8 lg:px-16 xl:px-24 2xl:px-28">
+          <div
+            class="grid items-center gap-14 lg:grid-cols-[minmax(520px,680px)_1fr]
+                   min-h-[120vh] lg:min-h-[140vh]"
+          >
+            <!-- LEFT -->
+            <div class="reveal">
+              <div
+                class="inline-flex items-center gap-3 rounded-full
+                       border border-white/10 bg-white/5
+                       px-5 py-2.5 shadow-glass backdrop-blur-xl"
+              >
+                <span class="h-2.5 w-2.5 rounded-full bg-cyan-300"></span>
+                <span class="text-sm opacity-80">Lorem ipsum Dodol Si amet …</span>
+              </div>
+
+              <h1
+                class="mt-10
+                       text-[56px] sm:text-[64px] lg:text-[88px] xl:text-[96px]
+                       font-light leading-[1.03]"
+              >
+                Lorem Dimsum<br />
+                is <span class="italic text-indigo-200">IPSUM</span>
+              </h1>
+
+              <p
+                class="mt-8 max-w-[620px]
+                       text-base lg:text-lg
+                       leading-relaxed text-white/65"
+              >
+                wagjawbgwhiagbahkgbanghkjwbangkhjwabngihwag
+                apage pokoknya gitu sadasfawgfwgavagfawf
+              </p>
+
+              <div class="mt-12 flex items-center gap-6">
+                <button
+                  id="heroCta"
+                  class="glass-btn group relative overflow-hidden
+                         rounded-full border border-white/10 bg-white/10
+                         px-8 py-4 text-base font-semibold
+                         shadow-glass backdrop-blur-xl
+                         transition hover:bg-white/15"
+                >
+                  <span class="relative z-10">mau lorem ipsum</span>
+                  <span
+                    class="shine absolute -inset-10 rotate-12
+                           bg-gradient-to-r from-transparent via-white/25 to-transparent
+                           opacity-0 group-hover:opacity-100"
+                  ></span>
+                </button>
+
+                <button
+                  class="rounded-full border border-white/10
+                         px-8 py-4 text-base text-white/70
+                         transition hover:text-white hover:bg-white/5"
+                >
+                  Pelajari
+                </button>
+              </div>
+            </div>
+
+            <!-- RIGHT -->
+            <div class="relative reveal flex justify-end">
+              <div class="relative w-full h-[520px] 2xl:h-[620px] overflow-visible">
+                <img
+                  class="hero-asset absolute right-0 bottom-0 h-full w-auto object-contain layer layer--mid"
+                  src="public/assets/orangg.png"
+                  alt="illustration"
+                  draggable="false"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ✅ SCROLL SPACER: bikin parallax kerasa -->
+      <section class="relative h-[60vh] md:h-[80vh] lg:h-[100vh]"></section>
+
+      <!-- SECTION AFTER HERO -->
+      <section class="z-30 relative mt-32 md:mt-48 lg:mt-64">
+        <div class="pointer-events-none fixed inset-0 noise"></div>
+        <div class="pointer-events-none absolute w-full h-[520px] overflow-visible" id="scene">
+          <img
+            src="public/assets/blob.png"
+            class="pointer-events-none relative left-0 top-0 translate-x-[17px] translate-y-[-100px] layer layer--slow"
+            draggable="false"
+          />
+        </div>
+
+        <div class="mx-auto max-w-6xl px-4 md:px-6">
+          <div class="relative px-6 py-14 md:px-10 md:py-20 min-h-[420px]">
+            <div class="grid items-center gap-10 md:grid-cols-2">
+              <div class="relative">
+                <img
+                  src="public/assets/Heart.png"
+                  alt="icon"
+                  class="pointer-events-none select-none
+                         max-w-none
+                         w-[360px] md:w-[520px] lg:w-[1000px]
+                         translate-x-[-500px] translate-y-[-19px] layer layer--fast"
+                  draggable="false"
+                />
+              </div>
+
+              <div class="text-left md:pl-6">
+                <p class="text-sm md:text-base text-white/60 max-w-md translate-x-[0px] translate-y-[-181px]">
+                  lololololololololololololo huhuhuhuhuhu dehel bismillah menangLorem ipsum dolor sit amet, consectetur
+                  adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+                  veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                </p>
+
+                <button
+                  class="translate-x-[0px] translate-y-[70px] glass-btn mt-6 rounded-full border border-white/10
+                         bg-white/10 px-8 py-3 text-sm font-semibold
+                         shadow-glass backdrop-blur-xl hover:bg-white/15 transition"
+                >
+                  mau lorem ipsum
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

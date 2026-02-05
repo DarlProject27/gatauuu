@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Extra polish */
+@layer utilities {
+  .noise {
+    background-image:
+      radial-gradient(circle at 1px 1px, rgba(255,255,255,.10) 1px, transparent 0);
+    background-size: 24px 24px;
+    opacity: .07;
+    mix-blend-mode: overlay;
+    main { position: relative; z-index: 10; }
+  }
+}
+/* ===== Layer system ===== */
+.layer {
+  pointer-events: none;  /* gak ganggu klik */
+  user-select: none;
+  will-change: transform;
+  transform: translate3d(0,0,0); /* GPU */
+}
+
+.layer--slow { --p: 0.10; --m: 6; }
+.layer--mid  { --p: 0.16; --m: 10; }
+.layer--fast { --p: 0.24; --m: 14; }
+
+/* Biar content aman di atas dekor */
+main { position: relative; z-index: 10; }
+/* ======================
+   PARALLAX SYSTEM
+====================== */
+
+.layer {
+  pointer-events: none;
+  user-select: none;
+  will-change: transform;
+  transform: translate3d(0,0,0);
+}
+
+/* depth presets */
+.layer--bg    { --p: 0.06; --m: 4; }
+.layer--slow  { --p: 0.10; --m: 6; }
+.layer--mid   { --p: 0.16; --m: 10; }
+.layer--fast  { --p: 0.26; --m: 16; }
+
+/* content safety */
+main {
+  position: relative;
+  z-index: 10;
+}
